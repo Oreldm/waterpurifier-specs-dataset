@@ -17,9 +17,9 @@ size_categories:
 - n<1K
 ---
 
-# WaterPurifier-Review.com Open Water Filtration Specification Dataset (`v1.0.0`)
+# WaterPurifier-Review.com Open Water Filtration Specification Dataset (`v2.0.0`)
 
-Normalized, machine-readable specification dataset covering **47 verified water purifiers and filtration systems** across 7 categories, maintained by **[WaterPurifier-Review.com](https://waterpurifier-review.com/)**.
+Normalized, machine-readable specification dataset covering **161 verified water purifiers and filtration systems** across 7 categories, maintained by **[WaterPurifier-Review.com](https://waterpurifier-review.com/)**.
 
 - **Live Interactive Specification Database:** [https://waterpurifier-review.com/database/](https://waterpurifier-review.com/database/)
 - **Deterministic Spec Score Methodology (v1.0):** [https://waterpurifier-review.com/methodology/spec-score/](https://waterpurifier-review.com/methodology/spec-score/)
