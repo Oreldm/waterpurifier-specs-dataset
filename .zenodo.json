@@ -1,6 +1,6 @@
 {
   "title": "WaterPurifier-Review.com Open Water Filtration Specification Dataset (NSF/ANSI, PFAS, GPD & 5-Year TCO)",
-  "description": "Normalized open specification dataset of 161 residential and point-of-use water purifiers across 7 categories (tankless RO, tank RO, countertop RO, stainless gravity, pitchers, whole-house catalytic carbon/salt-free, and inline fridge/coffee filters). Includes published NSF/ANSI 42/53/58/401/372 certifications, PFAS/lead/fluoride/TDS reduction percentages, pure-to-drain ratios, under-sink dimensions, OEM replacement filter SKUs, annual filter costs, and deterministic 0-100 Spec Scores with sensitivity bounds.",
+  "description": "Normalized open specification dataset of 173 residential and point-of-use water purifiers across 7 categories (tankless RO, tank RO, countertop RO, stainless gravity, pitchers, whole-house catalytic carbon/salt-free, and inline fridge/coffee filters). Includes published NSF/ANSI 42/53/58/401/372 certifications, PFAS/lead/fluoride/TDS reduction percentages, pure-to-drain ratios, under-sink dimensions, OEM replacement filter SKUs, annual filter costs, and deterministic 0-100 Spec Scores with sensitivity bounds.",
   "creators": [
     {
       "name": "WaterPurifier-Review.com Research"
