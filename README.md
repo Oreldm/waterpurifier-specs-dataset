@@ -1,5 +1,3 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25685196.svg)](https://doi.org/10.5281/zenodo.25685196)
-
 ---
 license: cc-by-4.0
 task_categories:
@@ -19,22 +17,34 @@ size_categories:
 - n<1K
 ---
 
-# WaterPurifier-Review.com Open Water Filtration Specification Dataset (`v2.0.0`)
+# WaterPurifier-Review.com Open Water Filtration Specification Dataset (`v2.2.0`)
 
-Normalized, machine-readable specification dataset covering **173 verified water purifiers and filtration systems** across 7 categories, maintained by **[WaterPurifier-Review.com](https://waterpurifier-review.com/)**.
+Normalized, machine-readable specification dataset covering **182 verified water purifiers and filtration systems** across 7 categories, maintained by **[WaterPurifier-Review.com](https://waterpurifier-review.com/)**.
 
 - **Live Interactive Specification Database:** [https://waterpurifier-review.com/database/](https://waterpurifier-review.com/database/)
 - **Deterministic Spec Score Methodology (v1.0):** [https://waterpurifier-review.com/methodology/spec-score/](https://waterpurifier-review.com/methodology/spec-score/)
 - **Free Interactive Tools (Client-Side & Embeddable):**
   - [Water Filter System Finder (PFAS, Well vs City, Renter)](https://waterpurifier-review.com/finder/)
   - [5-Year True Cost & Filter Replacement Calculator](https://waterpurifier-review.com/tco-calculator/)
-  - [Exact-Fit Replacement Water Filter Finder (OEM SKUs)](https://waterpurifier-review.com/filter-finder/)
+  - [Exact-Fit Replacement Water Filter Finder + .ics Reminders](https://waterpurifier-review.com/filter-finder/)
+  - [Which Water Test Do You Need? Diagnostic Tool](https://waterpurifier-review.com/water-test-finder/)
   - [Under-Sink Clearance & RO Waste Calculator (3:1 vs 1:3)](https://waterpurifier-review.com/clearance-calculator/)
-- **Core Technical Guides:**
-  - [Best Water Filters for PFAS, PFOA & PFOS](https://waterpurifier-review.com/guides/best-pfas-water-filters/)
-  - [Best Under-Sink Tankless RO Systems](https://waterpurifier-review.com/guides/best-tankless-ro-systems/)
-  - [Replacement Water Filter Guide & 5-Year TCO](https://waterpurifier-review.com/guides/replacement-water-filters/)
-  - [Under-Sink vs Countertop Reverse Osmosis](https://waterpurifier-review.com/guides/under-sink-vs-countertop-ro/)
+- **2027 Core Commercial & Technical Guides:**
+  - [Best Under-Sink Reverse Osmosis Systems (2027)](https://waterpurifier-review.com/guides/best-under-sink-ro-systems/)
+  - [Best Water Filters for PFAS, PFOA & PFOS (2027)](https://waterpurifier-review.com/guides/best-pfas-water-filters/)
+  - [Best Under-Sink Tankless RO Systems (2027)](https://waterpurifier-review.com/guides/best-tankless-ro-systems/)
+  - [Best Whole-Home Water Filtration Systems (2027)](https://waterpurifier-review.com/guides/best-whole-house-water-filters/)
+  - [Best Whole-House PFAS Water Filters (2027)](https://waterpurifier-review.com/guides/best-whole-house-pfas-water-filters/)
+  - [Best Office Water Filtration Systems (2027)](https://waterpurifier-review.com/guides/best-commercial-office-water-systems/)
+  - [Replacement Water Filter Guide & 5-Year TCO (2027)](https://waterpurifier-review.com/guides/replacement-water-filters/)
+  - [Live Verified Water Purifier Deals Today](https://waterpurifier-review.com/deals/)
+- **2027 Flagship Head-to-Head Comparisons:**
+  - [Waterdrop G3P800 vs APEC ROES-50](https://waterpurifier-review.com/compare/waterdrop-g3p800-vs-apec-roes-50/)
+  - [Waterdrop G5P700 vs Waterdrop G3P600](https://waterpurifier-review.com/compare/waterdrop-g5p700-vs-waterdrop-g3p600/)
+  - [Cloud RO vs Waterdrop G3P800](https://waterpurifier-review.com/compare/cloud-ro-vs-waterdrop-g3p800/)
+  - [AquaTru Under-Sink vs Waterdrop G3P800](https://waterpurifier-review.com/compare/aquatru-under-sink-vs-waterdrop-g3p800/)
+  - [Waterdrop X12-PRO vs Waterdrop X12](https://waterpurifier-review.com/compare/waterdrop-x12-pro-vs-waterdrop-x12/)
+  - [NatureFlow F4 vs Bluevua RO100ROPOT-UV](https://waterpurifier-review.com/compare/natureflow-f4-vs-bluevua-ro100ropot-uv/)
 
 ## Dataset Schema (`data/water_purifier_specs.csv` & `data/water_purifier_specs.json`)
 
